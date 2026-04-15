@@ -1,4 +1,3 @@
-import React from 'react';
 import { Link } from 'react-router-dom';
 import { MapPin, Phone, Mail, Globe, Share2, Smartphone, ShieldCheck } from 'lucide-react';
 

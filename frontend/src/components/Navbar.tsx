@@ -1,6 +1,6 @@
-import React, { useState, useEffect } from 'react';
+import { useState, useEffect } from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import { Menu, X, Phone, ShoppingCart } from 'lucide-react';
+import { Menu, X, Phone } from 'lucide-react';
 import { cn } from '../utils/cn';
 
 const Navbar = () => {

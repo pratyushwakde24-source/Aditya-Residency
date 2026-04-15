@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { MapPin, Phone, Mail, Clock, Send, ChevronRight, Globe, Share2, Smartphone, ShieldCheck } from 'lucide-react';
+import { MapPin, Phone, Mail, Send, Globe, Share2, Smartphone, ShieldCheck } from 'lucide-react';
 import toast from 'react-hot-toast';
 
 const Contact = () => {
@@ -41,7 +41,7 @@ const Contact = () => {
                             ].map((item, i) => (
                                 <div key={i} className="flex gap-6 group cursor-pointer">
                                     <div className="w-14 h-14 bg-white/5 border border-white/10 rounded-2xl flex items-center justify-center text-accent group-hover:bg-accent group-hover:text-primary transition-all duration-300">
-                                        {React.cloneElement(item.icon as React.ReactElement, { size: 24 })}
+                                        {React.cloneElement(item.icon as React.ReactElement<any>, { size: 24 })}
                                     </div>
                                     <div className="space-y-1">
                                         <p className="text-[10px] uppercase tracking-widest font-bold text-accent">{item.label}</p>
@@ -143,7 +143,7 @@ const Contact = () => {
                                         rel="noreferrer"
                                         className="w-14 h-14 bg-white border border-black/5 rounded-2xl flex items-center justify-center text-primary hover:bg-accent hover:text-primary transition-all duration-300 shadow-sm"
                                     >
-                                        {React.cloneElement(item.icon as React.ReactElement, { size: 20 })}
+                                        {React.cloneElement(item.icon as React.ReactElement<any>, { size: 20 })}
                                     </a>
                                 ))}
                              </div>

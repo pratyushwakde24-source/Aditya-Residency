@@ -1,7 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
-import { Calendar, Users, ChevronRight, Star, Wifi, Tv, Coffee, Wind, Shield, Clock, Car, ChevronDown, Phone } from 'lucide-react';
+import { Calendar, Users, ChevronRight, Star, Wifi, Tv, Coffee, Wind, Shield, Clock, Car, Phone } from 'lucide-react';
 import { cn } from '../utils/cn';
 
 const Home = () => {
