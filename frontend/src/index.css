@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Raleway:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary: #2C1F3E;
+  --accent: #D4AF37;
+  --light: #F9F7F4;
+  --surface: #F0EDE6;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--light);
+  color: var(--primary);
+  font-family: 'Raleway', sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Cinzel', serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@layer components {
+  .btn-gold {
+    @apply px-8 py-3 bg-accent text-white rounded-md border-b-4 border-b-[#8B7321] active:translate-y-1 transition-all duration-200 uppercase tracking-widest font-bold shadow-lg;
+  }
+  .btn-plum {
+    @apply px-8 py-3 bg-primary text-white rounded-md border-b-4 border-b-[#1A1226] active:translate-y-1 transition-all duration-200 uppercase tracking-widest font-bold shadow-lg;
+  }
+  .section-padding {
+    @apply py-20 px-4 md:px-8;
+  }
+  .card-luxury {
+    @apply bg-surface rounded-lg border-b-2 border-accent/20 p-6 shadow-sm hover:shadow-xl transition-all duration-300;
+  }
+}
