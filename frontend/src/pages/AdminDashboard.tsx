@@ -73,14 +73,14 @@ const OverviewContent = () => (
         {/* Stats Grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
             {[
-                { label: 'Total Bookings', val: '1,280', delta: '+12% this month', icon: <Calendar /> },
-                { label: 'Pending Confirmations', val: '42', delta: 'Requires immediate action', icon: <Clock /> },
-                { label: 'Banquet Enquiries', val: '18', delta: '+5 since yesterday', icon: <Star /> },
-                { label: 'Revenue (Monthly)', val: '₹4.2L', delta: '+8% vs last month', icon: <Users /> },
+                { label: 'Total Bookings', val: '1,280', delta: '+12% this month', icon: <Calendar size={28} /> },
+                { label: 'Pending Confirmations', val: '42', delta: 'Requires immediate action', icon: <Clock size={28} /> },
+                { label: 'Banquet Enquiries', val: '18', delta: '+5 since yesterday', icon: <Star size={28} /> },
+                { label: 'Revenue (Monthly)', val: '₹4.2L', delta: '+8% vs last month', icon: <Users size={28} /> },
             ].map((stat, i) => (
                 <div key={i} className="bg-white p-8 rounded-2xl shadow-sm border border-black/5 group hover:shadow-xl transition-all duration-300 relative overflow-hidden">
                     <div className="absolute top-0 right-0 w-24 h-24 bg-accent/5 rounded-full -translate-y-1/2 translate-x-1/2"></div>
-                    <div className="text-accent mb-6 group-hover:scale-110 transition-transform">{React.cloneElement(stat.icon as React.ReactElement, { size: 28 })}</div>
+                    <div className="text-accent mb-6 group-hover:scale-110 transition-transform">{React.cloneElement(stat.icon as React.ReactElement<any>, { size: 28 })}</div>
                     <p className="text-[10px] uppercase font-bold tracking-widest text-primary/40 mb-2">{stat.label}</p>
                     <h3 className="font-cinzel text-3xl font-bold text-primary mb-2">{stat.val}</h3>
                     <p className="text-[10px] uppercase font-bold tracking-widest text-[#25D366]">{stat.delta}</p>
@@ -146,13 +146,13 @@ const OverviewContent = () => (
     </div>
 );
 
-const Clock = ({ size }: { size: number }) => (
+const Clock = ({ size = 24 }: { size?: number }) => (
     <svg width={size} height={size} viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
         <path d="M12 8V12L15 15M21 12C21 16.9706 16.9706 21 12 21C7.02944 21 3 16.9706 3 12C3 7.02944 7.02944 3 12 3C16.9706 3 21 7.02944 21 12Z" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
     </svg>
 );
 
-const Star = ({ size }: { size: number }) => (
+const Star = ({ size = 24 }: { size?: number }) => (
     <svg width={size} height={size} viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
         <path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
     </svg>

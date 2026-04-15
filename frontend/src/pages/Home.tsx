@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React from 'react';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { Calendar, Users, ChevronRight, Star, Wifi, Tv, Coffee, Wind, Shield, Clock, Car, ChevronDown, Phone } from 'lucide-react';
@@ -220,7 +220,7 @@ const RoomsSection = () => {
                             <div className="flex gap-4 border-t border-black/5 pt-6">
                                 {room.amenities.map((item, i) => (
                                     <div key={i} className="text-accent/60">
-                                        {React.cloneElement(item as React.ReactElement, { size: 18 })}
+                                        {React.cloneElement(item as React.ReactElement<any>, { size: 18 })}
                                     </div>
                                 ))}
                             </div>
@@ -273,7 +273,7 @@ const AmenitiesGrid = () => {
                     {amenities.map((item, idx) => (
                         <div key={idx} className="bg-primary p-12 flex flex-col items-center justify-center text-center gap-6 group hover:bg-accent/5 transition-all duration-500">
                             <div className="text-accent group-hover:scale-110 group-hover:rotate-6 transition-all duration-500">
-                                {React.cloneElement(item.icon as React.ReactElement, { size: 36 })}
+                                {React.cloneElement(item.icon as React.ReactElement<any>, { size: 36 })}
                             </div>
                             <span className="text-white font-raleway text-sm uppercase tracking-widest font-bold opacity-70 group-hover:opacity-100">
                                 {item.name}

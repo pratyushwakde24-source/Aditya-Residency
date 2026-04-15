@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Wifi, Tv, Wind, Coffee, Star, Square, Users, ShieldCheck, ChevronRight, X } from 'lucide-react';
+import { Star, Square, Users, ShieldCheck, ChevronRight, X } from 'lucide-react';
 import { cn } from '../utils/cn';
 import toast from 'react-hot-toast';
 
@@ -204,7 +204,7 @@ const Rooms = () => {
     );
 };
 
-const BookingForm = ({ roomType, onClose }: { roomType: string, onClose: () => void }) => {
+const BookingForm = ({ onClose }: { roomType: string, onClose: () => void }) => {
     const handleSubmit = (e: React.FormEvent) => {
         e.preventDefault();
         toast.success("Reservation request sent! We'll call you shortly.", {

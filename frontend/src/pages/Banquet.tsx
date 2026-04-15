@@ -1,7 +1,6 @@
 import React from 'react';
-import { motion } from 'framer-motion';
-import { Users, Shield, Clock, MapPin, ChevronRight, MessageSquare, Star, Wind } from 'lucide-react';
-import { cn } from '../utils/cn';
+import { Users, Shield, Clock, MapPin, ChevronRight, MessageSquare, Star } from 'lucide-react';
+
 import toast from 'react-hot-toast';
 
 const Banquet = () => {
@@ -64,7 +63,7 @@ const Banquet = () => {
                         { title: "Seminars", desc: "Spacious seating arrangements and crystal-clear acoustics for engaging presentations.", icon: <MessageSquare /> },
                      ].map((type, i) => (
                         <div key={i} className="bg-surface p-10 rounded-2xl border border-black/5 hover:border-accent/40 shadow-sm hover:shadow-xl transition-all duration-300 group">
-                            <div className="text-accent mb-6 group-hover:scale-110 group-hover:rotate-6 transition-all duration-300">{React.cloneElement(type.icon as React.ReactElement, { size: 36 })}</div>
+                            <div className="text-accent mb-6 group-hover:scale-110 group-hover:rotate-6 transition-all duration-300">{React.cloneElement(type.icon as React.ReactElement<any>, { size: 36 })}</div>
                             <h3 className="font-cinzel text-xl font-bold text-primary mb-4">{type.title}</h3>
                             <p className="text-primary/60 text-sm leading-relaxed font-raleway">{type.desc}</p>
                         </div>

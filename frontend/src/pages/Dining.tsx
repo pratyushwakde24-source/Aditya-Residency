@@ -1,7 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { Wine, Utensils, Star, Clock, Beer, ChevronRight } from 'lucide-react';
-import { cn } from '../utils/cn';
 
 const Dining = () => {
     return (
@@ -57,7 +56,7 @@ const Dining = () => {
                                 { icon: <Wine />, title: "Ambiance", desc: "Elegant candlelit setting" },
                             ].map((item, i) => (
                                 <div key={i} className="flex gap-4">
-                                    <div className="text-accent shrink-0">{React.cloneElement(item.icon as React.ReactElement, { size: 28 })}</div>
+                                    <div className="text-accent shrink-0">{React.cloneElement(item.icon as React.ReactElement<any>, { size: 28 })}</div>
                                     <div>
                                         <h4 className="font-cinzel font-bold text-primary">{item.title}</h4>
                                         <p className="text-primary/40 text-xs font-raleway uppercase tracking-widest mt-1">{item.desc}</p>
